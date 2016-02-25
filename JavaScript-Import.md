@@ -12,7 +12,7 @@ import "module-name";
 
 Source: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)
 
-![Import AST and scopes](https://github.com/steindani/codemodel-rifle/wiki/img/import.dot.png)
+![Import AST and scopes](../img/import.dot.png)
 
-[PDF](https://github.com/steindani/codemodel-rifle/wiki/img/import.dot.pdf) 
-[DOT](https://github.com/steindani/codemodel-rifle/wiki/img/import.dot)
+[PDF](../img/import.dot.pdf) 
+[DOT](../img/import.dot)
