@@ -1,0 +1,170 @@
+digraph Neo {
+  node [
+    fontsize = "8"
+    shape = "Mrecord"
+    fontname = "Bitstream Vera Sans"
+  ]
+  edge [
+    fontname = "Bitstream Vera Sans"
+    fontsize = "8"
+  ]
+  N0 [
+    label = "{Node\[0\]: GlobalScope\n Scope|'type' = 'Global' : String\l'dynamic' = true : boolean\l}"
+  ]
+  N0 -> N23 [
+    label = "children\n"
+  ]
+  N0 -> N1 [
+    label = "astNode\n"
+  ]
+  N1 [
+    label = "{Node\[1\]: Module\n Node|}"
+  ]
+  N1 -> N22 [
+    label = "items\n"
+  ]
+  N1 -> N21 [
+    label = "items\n"
+  ]
+  N1 -> N20 [
+    label = "items\n"
+  ]
+  N1 -> N17 [
+    label = "items\n"
+  ]
+  N1 -> N12 [
+    label = "items\n"
+  ]
+  N1 -> N9 [
+    label = "items\n"
+  ]
+  N1 -> N6 [
+    label = "items\n"
+  ]
+  N1 -> N4 [
+    label = "items\n"
+  ]
+  N1 -> N2 [
+    label = "items\n"
+  ]
+  N2 [
+    label = "{Node\[2\]: Node\n Import\n ImportDeclaration|'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N2 -> N3 [
+    label = "defaultBinding\n"
+  ]
+  N3 [
+    label = "{Node\[3\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'defaultMember' : String\l}"
+  ]
+  N4 [
+    label = "{Node\[4\]: Node\n ImportDeclaration\n ImportNamespace|'defaultBinding' = 'null' : String\l'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N4 -> N5 [
+    label = "namespaceBinding\n"
+  ]
+  N5 [
+    label = "{Node\[5\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'name' : String\l}"
+  ]
+  N6 [
+    label = "{Node\[6\]: Node\n Import\n ImportDeclaration|'defaultBinding' = 'null' : String\l'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N6 -> N7 [
+    label = "namedImports\n"
+  ]
+  N7 [
+    label = "{Node\[7\]: Node\n ImportSpecifier|'name' = 'null' : String\l}"
+  ]
+  N7 -> N8 [
+    label = "binding\n"
+  ]
+  N8 [
+    label = "{Node\[8\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'member' : String\l}"
+  ]
+  N9 [
+    label = "{Node\[9\]: Node\n Import\n ImportDeclaration|'defaultBinding' = 'null' : String\l'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N9 -> N10 [
+    label = "namedImports\n"
+  ]
+  N10 [
+    label = "{Node\[10\]: Node\n ImportSpecifier|'name' = 'member' : String\l}"
+  ]
+  N10 -> N11 [
+    label = "binding\n"
+  ]
+  N11 [
+    label = "{Node\[11\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'alias' : String\l}"
+  ]
+  N12 [
+    label = "{Node\[12\]: Node\n Import\n ImportDeclaration|'defaultBinding' = 'null' : String\l'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N12 -> N15 [
+    label = "namedImports\n"
+  ]
+  N12 -> N13 [
+    label = "namedImports\n"
+  ]
+  N13 [
+    label = "{Node\[13\]: Node\n ImportSpecifier|'name' = 'null' : String\l}"
+  ]
+  N13 -> N14 [
+    label = "binding\n"
+  ]
+  N14 [
+    label = "{Node\[14\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'member1' : String\l}"
+  ]
+  N15 [
+    label = "{Node\[15\]: Node\n ImportSpecifier|'name' = 'null' : String\l}"
+  ]
+  N15 -> N16 [
+    label = "binding\n"
+  ]
+  N16 [
+    label = "{Node\[16\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'member2' : String\l}"
+  ]
+  N17 [
+    label = "{Node\[17\]: Node\n Import\n ImportDeclaration|'defaultBinding' = 'null' : String\l'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N17 -> N18 [
+    label = "namedImports\n"
+  ]
+  N17 -> N13 [
+    label = "namedImports\n"
+  ]
+  N18 [
+    label = "{Node\[18\]: Node\n ImportSpecifier|'name' = 'member2' : String\l}"
+  ]
+  N18 -> N19 [
+    label = "binding\n"
+  ]
+  N19 [
+    label = "{Node\[19\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'alias2' : String\l}"
+  ]
+  N20 [
+    label = "{Node\[20\]: Node\n Import\n ImportDeclaration|'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N20 -> N7 [
+    label = "namedImports\n"
+  ]
+  N20 -> N3 [
+    label = "defaultBinding\n"
+  ]
+  N21 [
+    label = "{Node\[21\]: Node\n ImportDeclaration\n ImportNamespace|'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N21 -> N5 [
+    label = "namespaceBinding\n"
+  ]
+  N21 -> N3 [
+    label = "defaultBinding\n"
+  ]
+  N22 [
+    label = "{Node\[22\]: Node\n Import\n ImportDeclaration|'defaultBinding' = 'null' : String\l'moduleSpecifier' = 'module-name' : String\l}"
+  ]
+  N23 [
+    label = "{Node\[23\]: Scope|'type' = 'Module' : String\l'dynamic' = false : boolean\l}"
+  ]
+  N23 -> N1 [
+    label = "astNode\n"
+  ]
+}
