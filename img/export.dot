@@ -1,0 +1,416 @@
+digraph Neo {
+  node [
+    fontsize = "8"
+    shape = "Mrecord"
+    fontname = "Bitstream Vera Sans"
+  ]
+  edge [
+    fontname = "Bitstream Vera Sans"
+    fontsize = "8"
+  ]
+  N0 [
+    label = "{Node\[0\]: GlobalScope\n Scope|'type' = 'Global' : String\l'dynamic' = true : boolean\l}"
+  ]
+  N0 -> N56 [
+    label = "variables\n"
+  ]
+  N0 -> N36 [
+    label = "children\n"
+  ]
+  N0 -> N33 [
+    label = "through\n"
+  ]
+  N0 -> N1 [
+    label = "astNode\n"
+  ]
+  N1 [
+    label = "{Node\[1\]: Module\n Node|}"
+  ]
+  N1 -> N6 [
+    label = "items\n"
+  ]
+  N1 -> N31 [
+    label = "items\n"
+  ]
+  N1 -> N29 [
+    label = "items\n"
+  ]
+  N1 -> N24 [
+    label = "items\n"
+  ]
+  N1 -> N22 [
+    label = "items\n"
+  ]
+  N1 -> N18 [
+    label = "items\n"
+  ]
+  N1 -> N10 [
+    label = "items\n"
+  ]
+  N1 -> N6 [
+    label = "items\n"
+  ]
+  N1 -> N7 [
+    label = "items\n"
+  ]
+  N1 -> N6 [
+    label = "items\n"
+  ]
+  N1 -> N2 [
+    label = "items\n"
+  ]
+  N2 [
+    label = "{Node\[2\]: Node\n ExportFrom\n ExportDeclaration|'moduleSpecifier' = 'null' : String\l}"
+  ]
+  N2 -> N5 [
+    label = "namedExports\n"
+  ]
+  N2 -> N4 [
+    label = "namedExports\n"
+  ]
+  N2 -> N3 [
+    label = "namedExports\n"
+  ]
+  N3 [
+    label = "{Node\[3\]: Node\n ExportSpecifier|'name' = 'null' : String\l'exportedName' = 'name1' : String\l}"
+  ]
+  N4 [
+    label = "{Node\[4\]: Node\n ExportSpecifier|'name' = 'null' : String\l'exportedName' = 'name2' : String\l}"
+  ]
+  N5 [
+    label = "{Node\[5\]: Node\n ExportSpecifier|'name' = 'null' : String\l'exportedName' = 'nameN' : String\l}"
+  ]
+  N6 [
+    label = "{Node\[6\]: Node\n EmptyStatement\n Statement|}"
+  ]
+  N7 [
+    label = "{Node\[7\]: Node\n ExportFrom\n ExportDeclaration|'moduleSpecifier' = 'null' : String\l}"
+  ]
+  N7 -> N9 [
+    label = "namedExports\n"
+  ]
+  N7 -> N8 [
+    label = "namedExports\n"
+  ]
+  N8 [
+    label = "{Node\[8\]: Node\n ExportSpecifier|'name' = 'variable1' : String\l'exportedName' = 'name1' : String\l}"
+  ]
+  N9 [
+    label = "{Node\[9\]: Node\n ExportSpecifier|'name' = 'variable2' : String\l'exportedName' = 'name2' : String\l}"
+  ]
+  N10 [
+    label = "{Node\[10\]: Node\n ExportDeclaration\n Export|}"
+  ]
+  N10 -> N11 [
+    label = "declaration\n"
+  ]
+  N11 [
+    label = "{Node\[11\]: Node\n VariableDeclaration\n FunctionDeclarationClassDeclarationVariableDeclaration\n VariableDeclarationBinding\n VariableDeclarationExpression|'kind' = 'let' : String\l}"
+  ]
+  N11 -> N16 [
+    label = "declarators\n"
+  ]
+  N11 -> N14 [
+    label = "declarators\n"
+  ]
+  N11 -> N12 [
+    label = "declarators\n"
+  ]
+  N12 [
+    label = "{Node\[12\]: Node\n VariableDeclarator|'init' = 'null' : String\l}"
+  ]
+  N12 -> N13 [
+    label = "binding\n"
+  ]
+  N13 [
+    label = "{Node\[13\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'name1' : String\l}"
+  ]
+  N14 [
+    label = "{Node\[14\]: Node\n VariableDeclarator|'init' = 'null' : String\l}"
+  ]
+  N14 -> N15 [
+    label = "binding\n"
+  ]
+  N15 [
+    label = "{Node\[15\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'name2' : String\l}"
+  ]
+  N16 [
+    label = "{Node\[16\]: Node\n VariableDeclarator|'init' = 'null' : String\l}"
+  ]
+  N16 -> N17 [
+    label = "binding\n"
+  ]
+  N17 [
+    label = "{Node\[17\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'nameN' : String\l}"
+  ]
+  N18 [
+    label = "{Node\[18\]: Node\n ExportDeclaration\n Export|}"
+  ]
+  N18 -> N19 [
+    label = "declaration\n"
+  ]
+  N19 [
+    label = "{Node\[19\]: Node\n VariableDeclaration\n FunctionDeclarationClassDeclarationVariableDeclaration\n VariableDeclarationBinding\n VariableDeclarationExpression|'kind' = 'let' : String\l}"
+  ]
+  N19 -> N20 [
+    label = "declarators\n"
+  ]
+  N20 [
+    label = "{Node\[20\]: Node\n VariableDeclarator|}"
+  ]
+  N20 -> N21 [
+    label = "init\n"
+  ]
+  N20 -> N13 [
+    label = "binding\n"
+  ]
+  N21 [
+    label = "{Node\[21\]: Node\n LiteralStringExpression\n Expression|'value' = 'Foo' : String\l}"
+  ]
+  N22 [
+    label = "{Node\[22\]: Node\n ExportDeclaration\n ExportDefault|}"
+  ]
+  N22 -> N23 [
+    label = "body\n"
+  ]
+  N23 [
+    label = "{Node\[23\]: Node\n Expression\n IdentifierExpression|'name' = 'expression' : String\l}"
+  ]
+  N24 [
+    label = "{Node\[24\]: Node\n ExportDeclaration\n ExportDefault|}"
+  ]
+  N24 -> N25 [
+    label = "body\n"
+  ]
+  N25 [
+    label = "{Node\[25\]: Node\n Statement\n FunctionDeclarationClassDeclarationVariableDeclaration\n FunctionDeclaration\n FunctionDeclarationClassDeclarationExpression\n Function|'isGenerator' = false : boolean\l}"
+  ]
+  N25 -> N28 [
+    label = "body\n"
+  ]
+  N25 -> N27 [
+    label = "params\n"
+  ]
+  N25 -> N26 [
+    label = "name\n"
+  ]
+  N26 [
+    label = "{Node\[26\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = '*default*' : String\l}"
+  ]
+  N27 [
+    label = "{Node\[27\]: Node\n FormalParameters|'rest' = 'null' : String\l}"
+  ]
+  N28 [
+    label = "{Node\[28\]: Node\n FunctionBody\n FunctionBodyExpression|}"
+  ]
+  N29 [
+    label = "{Node\[29\]: Node\n ExportDeclaration\n ExportDefault|}"
+  ]
+  N29 -> N30 [
+    label = "body\n"
+  ]
+  N30 [
+    label = "{Node\[30\]: Node\n Statement\n FunctionDeclarationClassDeclarationVariableDeclaration\n FunctionDeclaration\n FunctionDeclarationClassDeclarationExpression\n Function|'isGenerator' = false : boolean\l}"
+  ]
+  N30 -> N28 [
+    label = "body\n"
+  ]
+  N30 -> N27 [
+    label = "params\n"
+  ]
+  N30 -> N13 [
+    label = "name\n"
+  ]
+  N31 [
+    label = "{Node\[31\]: Node\n ExportFrom\n ExportDeclaration|'moduleSpecifier' = 'null' : String\l}"
+  ]
+  N31 -> N32 [
+    label = "namedExports\n"
+  ]
+  N32 [
+    label = "{Node\[32\]: Node\n ExportSpecifier|'name' = 'name1' : String\l'exportedName' = 'default' : String\l}"
+  ]
+  N33 [
+    label = "{Node\[33\]: HashTable|}"
+  ]
+  N33 -> N34 [
+    label = "expression\n"
+  ]
+  N33 -> N34 [
+    label = "expression\n"
+  ]
+  N34 [
+    label = "{Node\[34\]: Reference|'accessibility' = 'Read' : String\l}"
+  ]
+  N34 -> N35 [
+    label = "node\n"
+  ]
+  N35 [
+    label = "{Node\[35\]: Either|'tag' = 1 : int\l}"
+  ]
+  N35 -> N23 [
+    label = "data\n"
+  ]
+  N36 [
+    label = "{Node\[36\]: Scope|'type' = 'Module' : String\l'dynamic' = false : boolean\l}"
+  ]
+  N36 -> N43 [
+    label = "variables\n"
+  ]
+  N36 -> N40 [
+    label = "children\n"
+  ]
+  N36 -> N37 [
+    label = "children\n"
+  ]
+  N36 -> N33 [
+    label = "through\n"
+  ]
+  N36 -> N1 [
+    label = "astNode\n"
+  ]
+  N37 [
+    label = "{Node\[37\]: Scope|'type' = 'Function' : String\l'dynamic' = false : boolean\l}"
+  ]
+  N37 -> N38 [
+    label = "variables\n"
+  ]
+  N37 -> N25 [
+    label = "astNode\n"
+  ]
+  N38 [
+    label = "{Node\[38\]: LinkedHashMap\n Map|}"
+  ]
+  N38 -> N39 [
+    label = "arguments\n"
+  ]
+  N39 [
+    label = "{Node\[39\]: Variable|'name' = 'arguments' : String\l}"
+  ]
+  N40 [
+    label = "{Node\[40\]: Scope|'type' = 'Function' : String\l'dynamic' = false : boolean\l}"
+  ]
+  N40 -> N41 [
+    label = "variables\n"
+  ]
+  N40 -> N30 [
+    label = "astNode\n"
+  ]
+  N41 [
+    label = "{Node\[41\]: LinkedHashMap\n Map|}"
+  ]
+  N41 -> N42 [
+    label = "arguments\n"
+  ]
+  N42 [
+    label = "{Node\[42\]: Variable|'name' = 'arguments' : String\l}"
+  ]
+  N43 [
+    label = "{Node\[43\]: LinkedHashMap\n Map|}"
+  ]
+  N43 -> N54 [
+    label = "nameN\n"
+  ]
+  N43 -> N48 [
+    label = "name1\n"
+  ]
+  N43 -> N46 [
+    label = "name2\n"
+  ]
+  N43 -> N44 [
+    label = "*default*\n"
+  ]
+  N44 [
+    label = "{Node\[44\]: Variable|'name' = '*default*' : String\l}"
+  ]
+  N44 -> N45 [
+    label = "declarations\n"
+  ]
+  N45 [
+    label = "{Node\[45\]: Declaration|'kind' = 'FunctionDeclaration' : String\l}"
+  ]
+  N45 -> N26 [
+    label = "node\n"
+  ]
+  N46 [
+    label = "{Node\[46\]: Variable|'name' = 'name2' : String\l}"
+  ]
+  N46 -> N47 [
+    label = "declarations\n"
+  ]
+  N47 [
+    label = "{Node\[47\]: Declaration|'kind' = 'Let' : String\l}"
+  ]
+  N47 -> N15 [
+    label = "node\n"
+  ]
+  N48 [
+    label = "{Node\[48\]: Variable|'name' = 'name1' : String\l}"
+  ]
+  N48 -> N53 [
+    label = "declarations\n"
+  ]
+  N48 -> N52 [
+    label = "declarations\n"
+  ]
+  N48 -> N51 [
+    label = "declarations\n"
+  ]
+  N48 -> N49 [
+    label = "references\n"
+  ]
+  N49 [
+    label = "{Node\[49\]: Reference|'accessibility' = 'Write' : String\l}"
+  ]
+  N49 -> N50 [
+    label = "node\n"
+  ]
+  N50 [
+    label = "{Node\[50\]: Either|'tag' = 0 : int\l}"
+  ]
+  N50 -> N13 [
+    label = "data\n"
+  ]
+  N51 [
+    label = "{Node\[51\]: Declaration|'kind' = 'Let' : String\l}"
+  ]
+  N51 -> N13 [
+    label = "node\n"
+  ]
+  N52 [
+    label = "{Node\[52\]: Declaration|'kind' = 'Let' : String\l}"
+  ]
+  N52 -> N13 [
+    label = "node\n"
+  ]
+  N53 [
+    label = "{Node\[53\]: Declaration|'kind' = 'FunctionDeclaration' : String\l}"
+  ]
+  N53 -> N13 [
+    label = "node\n"
+  ]
+  N54 [
+    label = "{Node\[54\]: Variable|'name' = 'nameN' : String\l}"
+  ]
+  N54 -> N55 [
+    label = "declarations\n"
+  ]
+  N55 [
+    label = "{Node\[55\]: Declaration|'kind' = 'Let' : String\l}"
+  ]
+  N55 -> N17 [
+    label = "node\n"
+  ]
+  N56 [
+    label = "{Node\[56\]: LinkedHashMap\n Map|}"
+  ]
+  N56 -> N57 [
+    label = "expression\n"
+  ]
+  N57 [
+    label = "{Node\[57\]: Variable|'name' = 'expression' : String\l}"
+  ]
+  N57 -> N34 [
+    label = "references\n"
+  ]
+}
