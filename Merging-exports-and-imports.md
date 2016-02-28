@@ -10,8 +10,8 @@ doStuff();
 export default function doStuff() {}
 ```
 
-# Graph
-![Import AST and scopes](https://github.com/steindani/codemodel-rifle/wiki/img/merge.dot.png)
+# Faulty automatic merge
+![Faulty automatic merge](https://github.com/steindani/codemodel-rifle/wiki/img/merge.dot.png)
 
 [.png](https://github.com/steindani/codemodel-rifle/wiki/img/merge.dot.png) 
 [.pdf](https://github.com/steindani/codemodel-rifle/wiki/img/merge.dot.pdf) 
@@ -27,11 +27,23 @@ export default function doStuff() {}
  * For some reason these two nodes are already merged together. I've used the same `GraphIterator` instance, so if these two were the same `Object`s in Java, they are represented by the same node in the graph. *With the static parsing function in Shift this should not happen.*
 
 # Transformation
+
+## Initial, separated graph
+After using separating the same object references and storing them as different graph nodes, the following graph was presented:
+
+![Initial, separated graph](https://github.com/steindani/codemodel-rifle/wiki/img/separate.dot.png)
+
+[.png](https://github.com/steindani/codemodel-rifle/wiki/img/separate.dot.png) 
+[.pdf](https://github.com/steindani/codemodel-rifle/wiki/img/separate.dot.pdf) 
+[.dot](https://github.com/steindani/codemodel-rifle/wiki/img/separate.dot)
+
+## Steps
  1. Find the imported `IdentifierExporession` in the `GlobalScope` node's `items` list.
  2. Find the connected upstream `Variable` node.
  3. Find the `Declaration` for the `Export` that has a `Node` with the same `BindingIdentifier` as the import.
  4. Connect the `Variable` on the import side to the `Declaration` on the export side with a `declarations` relationship.
 
+## Query
 ```Cypher
 MATCH
 	(:ImportDeclaration)-[*]->(importIdentifier:BindingIdentifier)
