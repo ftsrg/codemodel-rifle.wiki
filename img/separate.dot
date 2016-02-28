@@ -1,0 +1,197 @@
+digraph Neo {
+  node [
+    fontsize = "8"
+    shape = "Mrecord"
+    fontname = "Bitstream Vera Sans"
+  ]
+  edge [
+    fontname = "Bitstream Vera Sans"
+    fontsize = "8"
+  ]
+  N209 [
+    label = "{Node\[209\]: GlobalScope\n Scope|'type' = 'Global' : String\l'dynamic' = true : boolean\l}"
+  ]
+  N209 -> N221 [
+    label = "variables\n"
+  ]
+  N209 -> N220 [
+    label = "children\n"
+  ]
+  N209 -> N217 [
+    label = "through\n"
+  ]
+  N209 -> N210 [
+    label = "astNode\n"
+  ]
+  N210 [
+    label = "{Node\[210\]: Module\n Node|}"
+  ]
+  N210 -> N214 [
+    label = "items\n"
+  ]
+  N210 -> N211 [
+    label = "items\n"
+  ]
+  N211 [
+    label = "{Node\[211\]: Node\n Import\n ImportDeclaration|'defaultBinding' = 'null' : String\l'moduleSpecifier' = 'export.js' : String\l}"
+  ]
+  N211 -> N212 [
+    label = "namedImports\n"
+  ]
+  N212 [
+    label = "{Node\[212\]: Node\n ImportSpecifier|'name' = 'null' : String\l}"
+  ]
+  N212 -> N213 [
+    label = "binding\n"
+  ]
+  N213 [
+    label = "{Node\[213\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'doStuff' : String\l}"
+  ]
+  N214 [
+    label = "{Node\[214\]: Node\n Statement\n ExpressionStatement|}"
+  ]
+  N214 -> N215 [
+    label = "expression\n"
+  ]
+  N215 [
+    label = "{Node\[215\]: Node\n Expression\n CallExpression|}"
+  ]
+  N215 -> N216 [
+    label = "callee\n"
+  ]
+  N216 [
+    label = "{Node\[216\]: Node\n Expression\n IdentifierExpression|'name' = 'doStuff' : String\l}"
+  ]
+  N217 [
+    label = "{Node\[217\]: HashTable|}"
+  ]
+  N217 -> N218 [
+    label = "doStuff\n"
+  ]
+  N217 -> N218 [
+    label = "doStuff\n"
+  ]
+  N218 [
+    label = "{Node\[218\]: Reference|'accessibility' = 'Read' : String\l}"
+  ]
+  N218 -> N219 [
+    label = "node\n"
+  ]
+  N219 [
+    label = "{Node\[219\]: Either|'tag' = 1 : int\l}"
+  ]
+  N219 -> N216 [
+    label = "data\n"
+  ]
+  N220 [
+    label = "{Node\[220\]: Scope|'type' = 'Module' : String\l'dynamic' = false : boolean\l}"
+  ]
+  N220 -> N217 [
+    label = "through\n"
+  ]
+  N220 -> N210 [
+    label = "astNode\n"
+  ]
+  N221 [
+    label = "{Node\[221\]: LinkedHashMap\n Map|}"
+  ]
+  N221 -> N222 [
+    label = "doStuff\n"
+  ]
+  N222 [
+    label = "{Node\[222\]: Variable|'name' = 'doStuff' : String\l}"
+  ]
+  N222 -> N218 [
+    label = "references\n"
+  ]
+  N223 [
+    label = "{Node\[223\]: GlobalScope\n Scope|'type' = 'Global' : String\l'dynamic' = true : boolean\l}"
+  ]
+  N223 -> N230 [
+    label = "children\n"
+  ]
+  N223 -> N224 [
+    label = "astNode\n"
+  ]
+  N224 [
+    label = "{Node\[224\]: Module\n Node|}"
+  ]
+  N224 -> N225 [
+    label = "items\n"
+  ]
+  N225 [
+    label = "{Node\[225\]: Node\n ExportDeclaration\n Export|}"
+  ]
+  N225 -> N226 [
+    label = "declaration\n"
+  ]
+  N226 [
+    label = "{Node\[226\]: Node\n Statement\n FunctionDeclarationClassDeclarationVariableDeclaration\n FunctionDeclaration\n FunctionDeclarationClassDeclarationExpression\n Function|'isGenerator' = false : boolean\l}"
+  ]
+  N226 -> N229 [
+    label = "body\n"
+  ]
+  N226 -> N228 [
+    label = "params\n"
+  ]
+  N226 -> N227 [
+    label = "name\n"
+  ]
+  N227 [
+    label = "{Node\[227\]: Node\n BindingIdentifier\n BindingIdentifierMemberExpression\n Binding|'name' = 'doStuff' : String\l}"
+  ]
+  N228 [
+    label = "{Node\[228\]: Node\n FormalParameters|'rest' = 'null' : String\l}"
+  ]
+  N229 [
+    label = "{Node\[229\]: Node\n FunctionBody\n FunctionBodyExpression|}"
+  ]
+  N230 [
+    label = "{Node\[230\]: Scope|'type' = 'Module' : String\l'dynamic' = false : boolean\l}"
+  ]
+  N230 -> N234 [
+    label = "variables\n"
+  ]
+  N230 -> N231 [
+    label = "children\n"
+  ]
+  N230 -> N224 [
+    label = "astNode\n"
+  ]
+  N231 [
+    label = "{Node\[231\]: Scope|'type' = 'Function' : String\l'dynamic' = false : boolean\l}"
+  ]
+  N231 -> N232 [
+    label = "variables\n"
+  ]
+  N231 -> N226 [
+    label = "astNode\n"
+  ]
+  N232 [
+    label = "{Node\[232\]: LinkedHashMap\n Map|}"
+  ]
+  N232 -> N233 [
+    label = "arguments\n"
+  ]
+  N233 [
+    label = "{Node\[233\]: Variable|'name' = 'arguments' : String\l}"
+  ]
+  N234 [
+    label = "{Node\[234\]: LinkedHashMap\n Map|}"
+  ]
+  N234 -> N235 [
+    label = "doStuff\n"
+  ]
+  N235 [
+    label = "{Node\[235\]: Variable|'name' = 'doStuff' : String\l}"
+  ]
+  N235 -> N236 [
+    label = "declarations\n"
+  ]
+  N236 [
+    label = "{Node\[236\]: Declaration|'kind' = 'FunctionDeclaration' : String\l}"
+  ]
+  N236 -> N227 [
+    label = "node\n"
+  ]
+}
