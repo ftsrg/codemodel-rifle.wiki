@@ -25,3 +25,35 @@ export default function doStuff() {}
    * [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)
    * [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export)
  * For some reason these two nodes are already merged together. I've used the same `GraphIterator` instance, so if these two were the same `Object`s in Java, they are represented by the same node in the graph. *With the static parsing function in Shift this should not happen.*
+
+# Transformation
+ 1. Find the imported `IdentifierExporession` in the `GlobalScope` node's `items` list.
+ 2. Find the connected upstream `Variable` node.
+ 3. Find the `Declaration` for the `Export` that has a `Node` with the same `BindingIdentifier` as the import.
+ 4. Connect the `Variable` on the import side to the `Declaration` on the export side with a `declarations` relationship.
+
+```Cypher
+MATCH
+	(:ImportDeclaration)-[*]->(importIdentifier:BindingIdentifier)
+MATCH
+	(:GlobalScope)-[:through]->(:HashTable)-[]->(reference:Reference)
+	-[:node]->(:Either)-[:data]->(identifier:IdentifierExpression)
+MATCH
+	(:ExportDeclaration)-[:declaration]->(:Node)-[:name]
+	->(exportIdentifier:BindingIdentifier)
+
+MATCH
+	(exportIdentifier)<-[:node]-(declaration:Declaration)
+MATCH
+	(reference)<-[:references]-(variable:Variable)
+
+WHERE
+	importIdentifier.name = identifier.name AND 
+	exportIdentifier.name = importIdentifier.name
+
+CREATE UNIQUE
+	(variable)-[:declarations]->(declaration)
+
+RETURN
+	importIdentifier, exportIdentifier, variable, declaration
+```
