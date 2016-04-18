@@ -1,5 +1,26 @@
 # Static Analysis
 
+## Shift
+ - http://shift-ast.org/
+ - https://github.com/shapesecurity/shift-java
+ - http://engineering.shapesecurity.com/2014/12/announcing-shift-javascript-ast.html
+ - http://engineering.shapesecurity.com/2015/01/a-technical-comparison-of-shift-and.html
+ - http://engineering.shapesecurity.com/2015/02/using-the-shift-reducer.html
+ - http://engineering.shapesecurity.com/2015/04/two-phase-parsing.html
+
+### Bandolier
+ - http://engineering.shapesecurity.com/2016/03/announce-bandolier.html
+ - https://github.com/shapesecurity/bandolier
+
+## acorn
+ - https://github.com/ternjs/acorn
+
+## ChakraCore
+ - https://github.com/Microsoft/ChakraCore
+
+## Traceur
+ - https://github.com/google/traceur-compiler
+
 
 # Type Inference
 
