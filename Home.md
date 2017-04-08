@@ -1,1 +1,1 @@
-Welcome to the codemodel-rifle wiki!
+The Codemodel-Rifle wiki describes the basics of the Codemodel-Rifle project.
