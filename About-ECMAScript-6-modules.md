@@ -65,11 +65,13 @@ The case-names are used in the code consistently.
 export { name1 };
 export { name1, name2, … };
 ```
-* **exportRename**
+
+* **exportAlias**
 ```
 export { name1 as exportedName1 };
 export { name1 as exportedName1, name2 as exportedName2, … };
 ```
+
 * **exportDeclaration**
 ```
 export let name1;
@@ -89,13 +91,37 @@ export const name1 = …, name2 = …, …;
 ### Import cases
 
 * **importDefault**
-```import defaultName from "exporter";```
+```
+import defaultName from "exporter";
+```
+
+* **importNamespace**
+```
 import * as exportedModule from "exporter";
+```
+
+* **importName**
+```
 import { name1, … } from "exporter";
+```
+
+* **importAlias**
+```
 import { name1 as importedName1, … } from "exporter";
-import defaultName, { name1 [ , [...] ] } from "exporter";
-import defaultName, * as exportedModule from "exporter";
+```
+
+* **importDefault**
+```
+import defaultName from "exporter";
+```
+
+* **importModule**
+
+Omitted. In this case, no bindings are made between the two module. See [here](http://exploringjs.com/es6/ch_modules.html#_importing-styles).
+
+```
 import "exporter";
+```
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
