@@ -90,6 +90,8 @@ export const name1 = …, name2 = …, …;
 
 ### Import cases
 
+The case-names are used in the code consistently.
+
 * **importDefault**
 ```
 import defaultName from "exporter";
