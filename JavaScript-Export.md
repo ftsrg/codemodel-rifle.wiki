@@ -1,3 +1,5 @@
+Codemodel-Rifle should be able to process not only files, but multiple related JavaScript files (modules) connected with ECMAScript 6's import and export statements. We need to connect the separate ASG's into one ASG containing all modules' contents in one GlobalScope.
+
 ```JavaScript
 export { name1, name2, …, nameN };
 export { variable1 as name1, variable2 as name2, …, nameN };
