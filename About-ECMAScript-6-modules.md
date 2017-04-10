@@ -36,15 +36,21 @@ export { name1, name2, … } from … ;
 export { import1 as importedName1, import2 as importedName2, … } from …;
 ```
 
-[Source: MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export)
+Source: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export)
 
 ### Import syntaxes
 
-Export syntaxes from MDN: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)
+```
+import defaultName from "exporter";
+import * as exportedModule from "exporter";
+import { name1, … } from "exporter";
+import { name1 as importedName1, … } from "exporter";
+import defaultName, { name1 [ , [...] ] } from "exporter";
+import defaultName, * as exportedModule from "exporter";
+import "exporter";
+```
 
-Based on the above list, I created the following list about all distinct ECMA6 import syntaxes:
-
-
+Source: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
