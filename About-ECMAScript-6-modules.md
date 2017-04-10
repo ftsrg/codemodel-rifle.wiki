@@ -13,7 +13,7 @@ Codemodel-Rifle should be able to process multiple related JavaScript files (mod
 
 ### Export syntaxes
 
-[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export](Export syntaxes from MDN):
+[Export syntaxes from MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export):
 
 Based on the above list, I created the following list about all distinct ECMA6 export syntaxes:
 
