@@ -115,13 +115,13 @@ import { name1 as importedName1, … } from "exporter";
 import defaultName from "exporter";
 ```
 
-* **importModule**
-
-Omitted. In this case, no bindings are made between the two module. See [here](http://exploringjs.com/es6/ch_modules.html#_importing-styles).
+* **importModule** (omitted)
 
 ```
 import "exporter";
 ```
+
+Omitted: in this case, no bindings are made between the two module. The first such import executes the module's body. See [here](http://exploringjs.com/es6/ch_modules.html#_importing-styles).
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
