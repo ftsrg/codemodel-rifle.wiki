@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 ECMAScript 6 gives us the possibility to write modular JavaScript softwares by using sort of Java-like importing.
 
@@ -7,7 +7,7 @@ ECMAScript 6 gives us the possibility to write modular JavaScript softwares by u
 * Imports' grammar from ECMA International: [http://www.ecma-international.org/ecma-262/6.0/#sec-imports](http://www.ecma-international.org/ecma-262/6.0/#sec-imports)
 * Exports' grammar from ECMA International: [http://www.ecma-international.org/ecma-262/6.0/#sec-exports](http://www.ecma-international.org/ecma-262/6.0/#sec-exports)
 
-# Processing modules on ASG-level
+## Processing modules on ASG-level
 
 Codemodel-Rifle should be able to process not only files, but multiple related JavaScript files (modules) connected with ECMAScript 6's import and export statements. We need to connect the separate ASG's into one ASG containing all modules' contents in one GlobalScope.
 
