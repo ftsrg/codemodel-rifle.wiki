@@ -1,17 +1,13 @@
-## Introduction
+# Introduction
 
 ECMAScript 6 gives us the possibility to write modular JavaScript softwares by using sort of Java-like importing.
 
-* Introduction to ECMAScript 6 modules: [http://2ality.com/2014/09/es6-modules-final.html](http://2ality.com/2014/09/es6-modules-final.html)
-* Further very good summary documentation: [http://exploringjs.com/es6/ch_modules.html](http://exploringjs.com/es6/ch_modules.html)
-* Imports' grammar from ECMA International: [http://www.ecma-international.org/ecma-262/6.0/#sec-imports](http://www.ecma-international.org/ecma-262/6.0/#sec-imports)
-* Exports' grammar from ECMA International: [http://www.ecma-international.org/ecma-262/6.0/#sec-exports](http://www.ecma-international.org/ecma-262/6.0/#sec-exports)
+* Introduction to ECMAScript 6 modules: <http://2ality.com/2014/09/es6-modules-final.html>
+* Further very good summary documentation: <http://exploringjs.com/es6/ch_modules.html>
+* Imports' grammar from ECMA International: <http://www.ecma-international.org/ecma-262/6.0/#sec-imports>
+* Exports' grammar from ECMA International: <http://www.ecma-international.org/ecma-262/6.0/#sec-exports>
 
-## Processing modules with Codemodel-Rifle
-
-Codemodel-Rifle should be able to process multiple related JavaScript files (modules) connected with ECMAScript 6's import and export statements. We need to connect the separate ASG's into one ASG containing all modules' contents in one GlobalScope.
-
-### Export syntaxes
+## Export syntaxes
 
 ```JavaScript
 export { name1, name2, … };
@@ -36,9 +32,9 @@ export { name1, name2, … } from … ;
 export { import1 as importedName1, import2 as importedName2, … } from …;
 ```
 
-Source: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export)
+Source: <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export>
 
-### Import syntaxes
+## Import syntaxes
 
 ```
 import defaultName from "exporter";
@@ -50,7 +46,32 @@ import defaultName, * as exportedModule from "exporter";
 import "exporter";
 ```
 
-Source: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)
+Source: <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import>
+
+# Processing modules with Codemodel-Rifle
+
+Codemodel-Rifle should be able to process multiple related JavaScript files (modules) connected with ECMAScript 6's import and export statements. We need to connect the separate ASG's into one ASG containing all modules' contents in one GlobalScope.
+
+## Distinct cases of import-export on AST-level
+
+### Export cases with names
+
+* *exportName*
+```
+export { name1 };
+```
+* *exportRename*
+```
+export { name1 as exportedName1 };
+```
+* *exportDeclaration*
+```
+export let name1;
+export var name1;
+export let name1 = …;
+export var name1 = …;
+export const name1 = …;
+```
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
