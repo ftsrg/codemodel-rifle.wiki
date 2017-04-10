@@ -50,27 +50,38 @@ Source: <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/State
 
 # Processing modules with Codemodel-Rifle
 
-Codemodel-Rifle should be able to process multiple related JavaScript files (modules) connected with ECMAScript 6's import and export statements. We need to connect the separate ASG's into one ASG containing all modules' contents in one GlobalScope.
+Codemodel-Rifle should be able to process multiple related JavaScript files (modules) connected with ECMAScript 6's import and export statements. We need to connect the separate ASG's into one ASG containing all modules' contents in one GlobalScope. This is done via Cypher queries after synchronising a code repository into Codemodel-Rifle. (See Connecting separate modules in the ASG.)
 
-## Distinct cases of import-export on AST-level
+## Distinct cases of import-export on AST-/ASG-level
 
-### Export cases with names
+We distinguish different import-export *syntaxes* (above) from different import-export *cases*. We do not care about the syntax, we are only interested in the AST- (and thus ASG-) representation of a certain case. The individual cases are detailed below. Within a case, all syntaxes are represented in the same way.
 
-* *exportName*
+### Export cases
+
+The case-names are used in the code consistently.
+
+* **exportName**
 ```
 export { name1 };
+export { name1, name2, … };
 ```
-* *exportRename*
+* **exportRename**
 ```
 export { name1 as exportedName1 };
+export { name1 as exportedName1, name2 as exportedName2, … };
 ```
 * *exportDeclaration*
 ```
 export let name1;
+export let name1, name2, …;
 export var name1;
+export var name1, name2, …;
 export let name1 = …;
+export let name1 = …, name2 = …, …;
 export var name1 = …;
+export var name1 = …, name2 = …, …;
 export const name1 = …;
+export const name1 = …, name2 = …, …;
 ```
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
