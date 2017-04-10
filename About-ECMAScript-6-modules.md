@@ -84,7 +84,18 @@ export const name1 = …;
 export const name1 = …, name2 = …, …;
 ```
 
-Work in progress…
+**Work in progress…**
+
+### Import cases
+
+* **importDefault**
+```import defaultName from "exporter";```
+import * as exportedModule from "exporter";
+import { name1, … } from "exporter";
+import { name1 as importedName1, … } from "exporter";
+import defaultName, { name1 [ , [...] ] } from "exporter";
+import defaultName, * as exportedModule from "exporter";
+import "exporter";
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
