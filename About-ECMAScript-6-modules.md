@@ -4,8 +4,8 @@ ECMAScript 6 gives us the possibility to write modular JavaScript softwares by u
 
 * Introduction to ECMAScript 6 modules: <http://2ality.com/2014/09/es6-modules-final.html>
 * Further very good summary documentation: <http://exploringjs.com/es6/ch_modules.html>
-* Imports' grammar from ECMA International: <http://www.ecma-international.org/ecma-262/6.0/#sec-imports>
 * Exports' grammar from ECMA International: <http://www.ecma-international.org/ecma-262/6.0/#sec-exports>
+* Imports' grammar from ECMA International: <http://www.ecma-international.org/ecma-262/6.0/#sec-imports>
 
 ## Export syntaxes
 
@@ -70,7 +70,7 @@ export { name1, name2, … };
 export { name1 as exportedName1 };
 export { name1 as exportedName1, name2 as exportedName2, … };
 ```
-* *exportDeclaration*
+* **exportDeclaration**
 ```
 export let name1;
 export let name1, name2, …;
@@ -83,6 +83,8 @@ export var name1 = …, name2 = …, …;
 export const name1 = …;
 export const name1 = …, name2 = …, …;
 ```
+
+Work in progress…
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
