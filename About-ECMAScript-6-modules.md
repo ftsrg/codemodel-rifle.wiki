@@ -22,8 +22,8 @@ export const name1 = …, name2 = …, … ;
 
 export expression;
 export default expression;
-export default function (…) { … }
 export default class { … }
+export default function (…) { … }
 export default function* (…) { … } // generator
 export default class name1 { … }
 export default function name1(…) { … }
