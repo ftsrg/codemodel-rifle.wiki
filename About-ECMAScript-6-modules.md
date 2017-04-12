@@ -112,7 +112,7 @@ export default expression;
 
 * **exportDefaultFunction**
 
-Generators are represented as functions in the ASG.
+Generators are represented as functions in the ASG with the property `isGenerator` set to `true`. At simple functions, `isGenerator` is set to `false`.
 
 ```JavaScript
 export default function (…) { … }
@@ -121,7 +121,7 @@ export default function* (…) { … }
 
 * **exportDefaultFunctionWithName**
 
-Generators are represented as functions in the ASG.
+Generators are represented as functions in the ASG with the property `isGenerator` set to `true`. At simple functions, `isGenerator` is set to `false`.
 
 ```JavaScript
 export default function name1(…) { … }
