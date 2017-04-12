@@ -96,6 +96,11 @@ export const name1 = …, name2 = …, …;
 
 ```JavaScript
 export default class { … }
+```
+
+* **exportDefaultClassWithName**
+
+```JavaScript
 export default class name1 { … }
 ```
 
