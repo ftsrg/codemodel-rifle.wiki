@@ -112,25 +112,19 @@ export default expression;
 
 * **exportDefaultFunction**
 
+Generators are represented as functions in the ASG.
+
 ```JavaScript
 export default function (…) { … }
+export default function* (…) { … }
 ```
 
 * **exportDefaultFunctionWithName**
 
+Generators are represented as functions too in the ASG.
+
 ```JavaScript
 export default function name1(…) { … }
-```
-
-* **exportDefaultGenerator**
-
-```JavaScript
-export default function* (…) { … }
-```
-
-* **exportDefaultGeneratorWithName**
-
-```JavaScript
 export default function* name1(…) { … }
 ```
 
