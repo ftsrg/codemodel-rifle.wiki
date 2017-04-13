@@ -12,7 +12,7 @@ These names are used in the code consistently.
 
 * **exportAlias**
 
-Known issue of Shift parser: at `export { name1 as default }` `name1` gets exported as a named export with the name `default`.
+Known issue of Shift parser: at `export { name1 as default }`, `name1` gets exported as a named export with the name `default`.
 
 ```JavaScript
 export { name1 as exportedName1 };
