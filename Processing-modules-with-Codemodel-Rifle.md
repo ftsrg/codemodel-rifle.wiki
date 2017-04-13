@@ -151,15 +151,6 @@ import * as exportedModule from "exporter";
 
 ## Import-export cases compatibility
 
-Currently unsupported import-export cases:
-
-* exportExpression
-* reexportAlias
-* reexportName
-* reexportNamespace
-* importModule
-* importNamespace
-
 | Import / Export               | importAlias | importDefault | importName |
 | ----------------------------- | ----------- | ------------- | ---------- |
 | exportAlias                   | ✓           | ✓             | ✓          |
@@ -170,6 +161,10 @@ Currently unsupported import-export cases:
 | exportDefaultFunction         | ✕           | ✓             | ✕          |
 | exportDefaultFunctionWithName | ✓           | ✓             | ✓          |
 | exportName                    | ✓           | ✕             | ✓          |
+
+*Currently unsupported import-export cases are not included in the compatibility table.*
+
+---
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
