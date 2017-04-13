@@ -4,7 +4,7 @@
 
 ## Basic operational process
 
-Codemodel-Rifle works on ECMAScript 6 code repositories incrementally. The ultimate goal of the project is to give insights of ECMAScript 6 code repositories by performing static analysis on not only individual modules, but on several related JavaScript-modules connected to each other, providing a wider range of finding human errors.
+Codemodel-Rifle analyses ECMAScript 6 code repositories incrementally. The ultimate goal of the project is to give insights of ECMAScript 6 code repositories by performing static analysis on not only individual modules, but on several related JavaScript-modules connected to each other, providing a wider range of finding human errors.
 
 Rifle begins the repository analysis procedure with parsing every **.js**-extensioned file (henceforth: `Module` or mainly `CompilationUnit`) with the [Shift Java ES2016](https://github.com/shapesecurity/shift-java/tree/es2016) parser into an AST. The given AST is then processed according to our custom logic defined in the ASTScopeProcessor class, transforming the AST into an ASG (Abstract Syntax Graph), and loading it into a Neo4j graph database.
 
