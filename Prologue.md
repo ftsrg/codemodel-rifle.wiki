@@ -1,1 +1,0 @@
-Basic architectural concepts of the Codemodel-Rifle project. WIP
