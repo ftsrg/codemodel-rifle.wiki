@@ -16,6 +16,6 @@ Currently, the Neo4j database instance is used via Gábor Szárnyas's [neo4j-dri
 
 ## Incrementality
 
-One of the project's main purposes is to analyse repositories incrementally, reducing several minutes or even hours per repository analysis to several seconds. This is planned to be done via Git diffs: at every repository analysis, only the changed files are updated in the graph.
+One of the project's main points is to analyse repositories incrementally, reducing several minutes or even hours per repository analysis to several seconds. This is planned to be done via Git diffs: at every repository analysis, only the changed files are updated in the graph.
 
 The analysis queries are planned to be run with FTSRG's [ingraph](https://github.com/ftsrg/ingraph) Neo4j driver, which is incremental itself: it evaluates standing queries over a continously changing graph very effectively.
