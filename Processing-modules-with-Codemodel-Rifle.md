@@ -151,6 +151,8 @@ import * as exportedModule from "exporter";
 
 ## Import-export cases compatibility
 
+*Currently unsupported import-export cases are not included in the compatibility table.*
+
 | Import / Export               | importAlias | importDefault | importName |
 | ----------------------------- | ----------- | ------------- | ---------- |
 | exportAlias                   | ✓           | ✓             | ✓          |
@@ -161,8 +163,6 @@ import * as exportedModule from "exporter";
 | exportDefaultFunction         | ✕           | ✓             | ✕          |
 | exportDefaultFunctionWithName | ✓           | ✓             | ✓          |
 | exportName                    | ✓           | ✕             | ✓          |
-
-*Currently unsupported import-export cases are not included in the compatibility table.*
 
 ---
 
