@@ -1,10 +1,10 @@
 # Processing modules with Codemodel-Rifle
 
-Codemodel-Rifle should be able to process multiple related JavaScript files (modules) connected with ECMAScript 6's import and export statements. We need to connect the separate ASG's into one ASG containing all modules' contents in one GlobalScope. This is done via Cypher queries after synchronising a code repository into Codemodel-Rifle. (See Connecting separate modules in the ASG.)
+Codemodel-Rifle should be able to process multiple related JavaScript files (modules) connected with ECMAScript 6's import and export statements. We need to connect the distinct ASG's into one ASG containing all related (connected) modules' contents. This is done via Cypher queries after synchronising a code repository into Codemodel-Rifle.
 
 ## AST-/ASG-indifferent import-export cases
 
-We distinguish different import-export [*syntaxes*](https://github.com/FTSRG/codemodel-rifle/wiki/About-ECMAScript-6-modules) from different import-export *cases*. We do not care about the syntax, we are only interested in the AST- (and thus ASG-) representation of a certain case. The individual cases are detailed below. Within a case, all syntaxes are AST-indifferent.
+We distinguish different import-export [*syntaxes*](https://github.com/FTSRG/codemodel-rifle/wiki/About-ECMAScript-6-modules) from different import-export *cases*. We do not care about the syntax, we are only interested in the AST- (and thus ASG-) representation of a certain case. The individual cases are detailed below. Within a case, all syntaxes are ASG-indifferent.
 
 ### Export cases
 
