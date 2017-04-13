@@ -1,5 +1,3 @@
-# [Wiki](https://github.com/FTSRG/codemodel-rifle/wiki)
-
 ## Getting started
 
 * [Framework concepts](https://github.com/FTSRG/codemodel-rifle/wiki/Framework-concepts)
