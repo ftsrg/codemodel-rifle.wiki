@@ -14,6 +14,10 @@
 
 * [Proof-of-concept dead code search example](https://github.com/FTSRG/codemodel-rifle/wiki/Dead-code-search)
 
+## Testing
+
+* [Repositories to be tested with Codemodel-Rifle](https://github.com/FTSRG/codemodel-rifle/wiki/Repositories-to-be-tested-with-Codemodel-Rifle)
+
 ## Related work
 
 * [Related work summary](https://github.com/FTSRG/codemodel-rifle/wiki/Related-work-summary)
