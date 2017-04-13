@@ -10,6 +10,7 @@
 ### ECMAScript 6 modules
 
 * [About ECMAScript 6 modules](https://github.com/FTSRG/codemodel-rifle/wiki/About-ECMAScript-6-modules)
+* [Merging imports and exports](https://github.com/FTSRG/codemodel-rifle/wiki/Merging-exports-and-imports)
 
 ### Dead code search
 
