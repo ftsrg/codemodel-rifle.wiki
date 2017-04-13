@@ -156,13 +156,13 @@ An *emphasized* import/export case is not supported, thus is not implemented.
 | Import / Export               | importAlias | importDefault | importName |
 | ----------------------------- | ----------- | ------------- | ---------- |
 | exportAlias                   | ✓           | ✓             | ✓          |
-| exportDeclaration             | ✓           | ✖             | ✓          |
-| exportDefaultClass            | ✖           | ✓             | ✖          |
+| exportDeclaration             | ✓           | ×             | ✓          |
+| exportDefaultClass            | ×           | ✓             | ×          |
 | exportDefaultClassWithName    | ✓           | ✓             | ✓          |
-| exportDefaultExpression       | ✖           | ✓             | ✖          |
-| exportDefaultFunction         | ✖           | ✓             | ✖          |
+| exportDefaultExpression       | ×           | ✓             | ×          |
+| exportDefaultFunction         | ×           | ✓             | ×          |
 | exportDefaultFunctionWithName | ✓           | ✓             | ✓          |
-| exportName                    | ✓           | ✖             | ✓          |
+| exportName                    | ✓           | ×             | ✓          |
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
