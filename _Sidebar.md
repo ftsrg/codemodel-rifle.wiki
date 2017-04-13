@@ -2,7 +2,7 @@
 
 ## Getting started
 
-* Concepts
+* [Framework concepts](https://github.com/FTSRG/codemodel-rifle/wiki/Framework-concepts)
 * Architecture
 
 ## Functionality
