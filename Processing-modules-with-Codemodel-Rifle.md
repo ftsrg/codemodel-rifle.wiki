@@ -151,7 +151,7 @@ import * as exportedModule from "exporter";
 
 ## Import-export cases compatibility
 
-*Currently unsupported import-export cases are not included in the compatibility table.*
+Currently unsupported import-export cases are not included in the compatibility table.
 
 | Import / Export               | importAlias | importDefault | importName |
 | ----------------------------- | ----------- | ------------- | ---------- |
