@@ -153,20 +153,16 @@ import * as exportedModule from "exporter";
 
 An *emphasized* import/export case is not supported, thus is not implemented.
 
-| Import/export case            | importAlias | importDefault | importName | *importModule* | *importNamespace* |
-| ----------------------------- | ----------- | ------------- | ---------- | -------------- | ----------------- |
-| exportAlias                   |             |               |            |                |                   |
-| exportAsDefault               |             |               |            |                |                   |
-| exportDeclaration             |             |               |            |                |                   |
-| exportDefaultClass            |             |               |            |                |                   |
-| exportDefaultClassWithName    |             |               |            |                |                   |
-| exportDefaultExpression       |             |               |            |                |                   |
-| exportDefaultFunction         |             |               |            |                |                   |
-| exportDefaultFunctionWithName |             |               |            |                |                   |
-| exportName                    |             |               |            |                |                   |
-| *exportExpression*            |             |               |            |                |                   |
-| *reexportAlias*               |             |               |            |                |                   |
-| *reexportName*                |             |               |            |                |                   |
+| Import / Export               | importAlias | importDefault | importName |
+| ----------------------------- | ----------- | ------------- | ---------- |
+| exportAlias                   | ✓           | ✓             | ✓          |
+| exportDeclaration             | ✓           | ✖             | ✓          |
+| exportDefaultClass            | ✖           | ✓             | ✖          |
+| exportDefaultClassWithName    | ✓           | ✓             | ✓          |
+| exportDefaultExpression       | ✖           | ✓             | ✖          |
+| exportDefaultFunction         | ✖           | ✓             | ✖          |
+| exportDefaultFunctionWithName | ✓           | ✓             | ✓          |
+| exportName                    | ✓           | ✖             | ✓          |
 
 Since there are multiple default exports, this code is not valid. Thus the graph may also be incorrect.
 
