@@ -151,7 +151,14 @@ import * as exportedModule from "exporter";
 
 ## Import-export cases compatibility
 
-An *emphasized* import/export case is not supported, thus is not implemented.
+Currently unsupported import-export cases:
+
+* exportExpression
+* reexportAlias
+* reexportName
+* reexportNamespace
+* importModule
+* importNamespace
 
 | Import / Export               | importAlias | importDefault | importName |
 | ----------------------------- | ----------- | ------------- | ---------- |
