@@ -65,14 +65,6 @@ export { name1, name2, … };
 
 ---
 
-* **exportAnonymousDeclaration** (not supported)
-
-*Currently not supported.*
-
-```JavaScript
-export expression;
-```
-
 * **exportDefaultAnonymousDeclaration** (not supported)
 
 *Currently not supported.*
