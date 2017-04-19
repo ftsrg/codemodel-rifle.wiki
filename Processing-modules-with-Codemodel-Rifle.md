@@ -33,6 +33,9 @@ export var name1 = …;
 export var name1 = …, name2 = …, …;
 export const name1 = …;
 export const name1 = …, name2 = …, …;
+export function name1(…) { … };
+export function* name1(…) { … };
+export class name1 { … }
 ```
 
 * **exportDefaultDeclaration**
@@ -40,9 +43,6 @@ export const name1 = …, name2 = …, …;
 Generators are represented as functions in the ASG with the `FunctionDeclaration` node's property `isGenerator` set to `true`. At simple functions, `isGenerator` is set to `false`.
 
 ```JavaScript
-export default let name1 = …;
-export default var name1 = …;
-export default const name1 = …;
 export default function name1(…) { … };
 export default function* name1(…) { … };
 export default class name1 { … }
