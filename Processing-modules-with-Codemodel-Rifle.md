@@ -147,6 +147,8 @@ import defaultName from "exporter";
 import { name1, … } from "exporter";
 ```
 
+---
+
 * **importModule** (not supported)
 
 *Not supported: in this case, no bindings are made between the two module. The first such import executes the imported module's body. See [here](http://exploringjs.com/es6/ch_modules.html#_importing-styles).*
