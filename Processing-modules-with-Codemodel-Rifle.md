@@ -81,7 +81,7 @@ export default class { … }
 export default expression;
 ```
 
-* **exportDefaultFunction**
+* **exportDefaultFunction** (not supported)
 
 *Currently not supported.*
 
