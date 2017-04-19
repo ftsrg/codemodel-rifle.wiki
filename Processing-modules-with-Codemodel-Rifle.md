@@ -22,6 +22,8 @@ export { name1 as default, … };
 
 * **exportDeclaration**
 
+Generators are represented as functions in the ASG with the `FunctionDeclaration` node's property `isGenerator` set to `true`. At simple functions, `isGenerator` is set to `false`.
+
 ```JavaScript
 export let name1;
 export let name1, name2, …;
