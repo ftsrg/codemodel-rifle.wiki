@@ -10,7 +10,7 @@ Rifle begins the repository analysis procedure with parsing every **.js**-extens
 
 At the beginning, every `CompilationUnit` of the analysed repository is a separate graph. At every repository check, we connect these separate graphs according to [ECMAScript 6 import and export statements](https://github.com/FTSRG/codemodel-rifle/wiki/About-ECMAScript-6-modules), so related `CompilationUnit`s will be ASG-connected, enabling us to run queries involving multiple `CompilationUnit`s. See [Processing modules with Codemodel-Rifle](https://github.com/FTSRG/codemodel-rifle/wiki/Processing-modules-with-Codemodel-Rifle).
 
-Currently, the Neo4j database instance is used via Gábor Szárnyas's [neo4j-drivers](https://github.com/szarnyasg/neo4j-drivers) package, which is configured to provide an in-memory graph database for testing and implementing graph.
+Currently, the Neo4j database instance is used via Gábor Szárnyas's [neo4j-drivers](https://github.com/szarnyasg/neo4j-drivers) package, which is configured to provide an in-memory graph database for testing and manipulating the graph.
 
 ## Incrementality
 
