@@ -65,39 +65,23 @@ export { name1, name2, … };
 
 ---
 
-* **exportDefaultClass** (not supported)
+* **exportAnonymousDeclaration** (not supported)
 
 *Currently not supported.*
 
 ```JavaScript
-export default class { … }
+export expression;
 ```
 
-* **exportDefaultExpression** (not supported)
+* **exportDefaultAnonymousDeclaration** (not supported)
 
 *Currently not supported.*
 
 ```JavaScript
 export default expression;
-```
-
-* **exportDefaultFunction** (not supported)
-
-*Currently not supported.*
-
-Generators are represented as functions in the ASG with the `FunctionDeclaration` node's property `isGenerator` set to `true`. At simple functions, `isGenerator` is set to `false`.
-
-```JavaScript
+export default class { … }
 export default function (…) { … }
 export default function* (…) { … }
-```
-
-* **exportExpression** (not supported)
-
-*Not supported: expressions can not be imported.*
-
-```JavaScript
-export expression;
 ```
 
 * **reexportAlias** (not supported)
