@@ -149,11 +149,8 @@ Currently unsupported import-export cases are not included in the compatibility 
 | ----------------------------- | ----------- | ------------- | ---------- |
 | exportAlias                   | ✓           | ✓             | ✓          |
 | exportDeclaration             | ✓           | ✕             | ✓          |
-| exportDefaultClass            | ✕           | ✓             | ✕          |
-| exportDefaultClassWithName    | ✓           | ✓             | ✓          |
-| exportDefaultExpression       | ✕           | ✓             | ✕          |
-| exportDefaultFunction         | ✕           | ✓             | ✕          |
-| exportDefaultFunctionWithName | ✓           | ✓             | ✓          |
+| exportDefaultDeclaration      | ✓           | ✓             | ✓          |
+| exportDefaultName             | ✓           | ✓             | ✓          |
 | exportName                    | ✓           | ✕             | ✓          |
 
 ---
