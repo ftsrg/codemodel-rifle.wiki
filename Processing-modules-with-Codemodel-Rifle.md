@@ -35,31 +35,10 @@ export const name1 = …;
 export const name1 = …, name2 = …, …;
 ```
 
-* **exportDefaultClass**
-
-```JavaScript
-export default class { … }
-```
-
 * **exportDefaultClassWithName**
 
 ```JavaScript
 export default class name1 { … }
-```
-
-* **exportDefaultExpression**
-
-```JavaScript
-export default expression;
-```
-
-* **exportDefaultFunction**
-
-Generators are represented as functions in the ASG with the `FunctionDeclaration` node's property `isGenerator` set to `true`. At simple functions, `isGenerator` is set to `false`.
-
-```JavaScript
-export default function (…) { … }
-export default function* (…) { … }
 ```
 
 * **exportDefaultFunctionWithName**
@@ -76,6 +55,33 @@ export default function* name1(…) { … }
 ```JavaScript
 export { name1 };
 export { name1, name2, … };
+```
+
+* **exportDefaultClass** (not supported)
+
+*Currently not supported.*
+
+```JavaScript
+export default class { … }
+```
+
+* **exportDefaultExpression** (not supported)
+
+*Currently not supported.*
+
+```JavaScript
+export default expression;
+```
+
+* **exportDefaultFunction**
+
+*Currently not supported.*
+
+Generators are represented as functions in the ASG with the `FunctionDeclaration` node's property `isGenerator` set to `true`. At simple functions, `isGenerator` is set to `false`.
+
+```JavaScript
+export default function (…) { … }
+export default function* (…) { … }
 ```
 
 * **exportExpression** (not supported)
