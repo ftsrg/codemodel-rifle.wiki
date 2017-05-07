@@ -90,7 +90,6 @@ export { import1 as importedName1, import2 as importedName2, … } from …;
 
 ```JavaScript
 export { name1, name2, … } from … ;
-export { import1 as importedName1, import2 as importedName2, … } from …;
 ```
 
 * **reexportNamespace** (not supported)
